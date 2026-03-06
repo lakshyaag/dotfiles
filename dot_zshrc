@@ -123,4 +123,17 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 alias ls="eza --icons"
 alias ll="eza -l --icons"
 alias la="eza -la --icons"
+alias lt='eza --tree --level=2 --icons'
+alias ltd='eza --tree --level=2 --icons --only-dirs'
+
+# alias
+alias lg='lazygit'
+alias cat='bat'
+alias grep='rg'
+alias find='fd'
+alias top='btop'
+
+# functions
+# cd and ls
+cl() { cd "$1" && ll }
 
