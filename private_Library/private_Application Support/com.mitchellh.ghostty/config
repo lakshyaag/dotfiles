@@ -49,11 +49,11 @@
 # resize-overlay-duration = 4s 200ms
 theme = TokyoNight Night
 
-window-height=30
-window-width=120
+window-height=26
+window-width=60
 window-padding-x = 24
 window-padding-y = 24
 
 font-family = "MesloLGM Nerd Font Mono"
-font-size = 20
+font-size = 16
 macos-titlebar-style = "tabs"

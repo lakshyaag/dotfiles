@@ -137,3 +137,6 @@ alias top='btop'
 # cd and ls
 cl() { cd "$1" && ll }
 
+
+# opencode
+export PATH=/Users/lakshyaag/.opencode/bin:$PATH
